@@ -1,5 +1,8 @@
 module RandomFields
 
-# Write your package code here.
-println("RandomFields.jl is loaded")
+include("statistics/choquet.jl")
+using .ChoquetCapacity
+
+export ChoquetCapacity
+
 end
